@@ -45,8 +45,6 @@
 		"vite-plugin-devtools-json": "^1.0.0"
 	},
 	"dependencies": {
-		"convex": "^1.31.2",
-		"convex-svelte": "^0.0.12",
 		"runed": "^0.37.1"
 	}
 }

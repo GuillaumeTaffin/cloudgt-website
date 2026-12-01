@@ -11,9 +11,12 @@ Personal website for Guillaume Taffin, Tech Leader at AKUR8, based in Montreal, 
 
 ## Development
 
+Tools are pinned in `mise.toml` ([mise](https://mise.jdx.dev)).
+
 ```sh
-bun install
-bun run dev
+./setup.sh   # mise install + just setup
+just dev     # dev server
+just         # list recipes
 ```
 
 <!-- CI trigger -->
