@@ -6,7 +6,6 @@ bun.lock
 bun.lockb
 
 # Generated files
-src/convex/_generated/
 .claude/
 
 # Miscellaneous

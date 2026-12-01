@@ -4,10 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a SvelteKit website integrated with Convex as the backend/database. The project uses:
+This is a SvelteKit website. The project uses:
 
 - **SvelteKit 2** with Svelte 5 (using runes syntax like `$props()`, `@render`)
-- **Convex** for backend functions and database (via convex-svelte integration)
 - **Tailwind CSS 4** (via Vite plugin)
 - **Node.js adapter** for deployment
 - **Bun** as the package manager (see bun.lock)
@@ -43,15 +42,6 @@ bun run lint           # Run prettier check and eslint
 bun run format         # Auto-format all files with prettier
 ```
 
-### Convex
-
-```bash
-bunx convex dev         # Run Convex development server
-bunx convex deploy      # Deploy Convex functions
-bunx convex -h          # See all Convex CLI commands
-bunx convex docs        # Open Convex documentation
-```
-
 ## Architecture
 
 ### Frontend (SvelteKit)
@@ -60,14 +50,6 @@ bunx convex docs        # Open Convex documentation
 - Shared components and utilities in `src/lib/` (accessible via `$lib` alias)
 - Global layout at `src/routes/+layout.svelte` includes `layout.css` for Tailwind
 - Uses Svelte 5 syntax (`$props()`, `@render children()`, etc.)
-
-### Backend (Convex)
-
-- Convex functions in `src/convex/` (configured in convex.json)
-- Generated types in `src/convex/_generated/` (do not edit manually)
-- Import from generated server: `import { query, mutation } from "./_generated/server"`
-- Use `convex-svelte` package for Svelte integration (not React hooks)
-- Validators from `convex/values` for type-safe arguments
 
 ### UI Components
 
@@ -92,10 +74,6 @@ bunx convex docs        # Open Convex documentation
 - `no-undef` ESLint rule disabled (TypeScript handles this)
 
 ## Key Integration Points
-
-### Convex + Svelte
-
-When using Convex in Svelte components, use `convex-svelte` bindings (not React's useQuery/useMutation). The integration pattern differs from the React examples in `src/convex/README.md`.
 
 ### Environment Variables
 

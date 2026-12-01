@@ -42,9 +42,5 @@ export default defineConfig(
 			// Disable for simple personal site with static links
 			'svelte/no-navigation-without-resolve': 'off'
 		}
-	},
-	{
-		// Ignore generated files
-		ignores: ['src/convex/_generated/**']
 	}
 );
